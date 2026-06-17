@@ -1,0 +1,21 @@
+# @title
+senha = ""
+
+while senha != "123":
+    senha = input("Digite a senha: ")
+
+print("Acesso liberado!")
+L1=int(input("Digite o nº de páginas do livro 1: "))
+
+print(L1)
+L1=int(input("Digite o nº de páginas do livro 1: "))
+
+print(L1)
+l1,l2,l3
+5
+L1=int(input("Digite o nº de páginas do livro 1: "))
+L2=int(input("digite o nº de pagina do livro 2: "))
+l3=int(input("digite o nº de pagina do livro 3: "))
+
+maior_numero_de_paginas=max(L1,L2,l3)
+print("o livro com maior nº de páginas é:", maior_numero_de_paginas)
